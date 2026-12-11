@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #16187c;
+    color: #ffffff;
+}
+
+.ocean-section {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+
+
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 100%;
+    max-width: 1150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+
+.left-side {
+    width: 50%;
+    max-width: 520px;
+}
+
+h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 46px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+.desc {
+    font-size: 14px;
+    line-height: 1.65;
+    color: #d8e1ff;
+    margin-bottom: 24px;
+}
+
+.contract-block {
+    margin-bottom: 30px;
+}
+
+.contract-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #93b4ff;
+    margin-bottom: 6px;
+}
+
+.contract-code {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+    word-break: break-all;
+}
+
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.knopka {
+    display: flex;
+    align-items: center;
+    height: 46px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.04);
+    cursor: pointer;
+    transition: 0.25s ease;
+    user-select: none;
+}
+
+.knopka:hover {
+    background: rgba(255, 255, 255, 0.15);
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.arrow-box {
+    width: 44px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-right: 1px solid rgba(255, 255, 255, 0.25);
+    font-size: 15px;
+    color: #ffffff;
+    flex-shrink: 0;
+}
+
+.btn-text {
+    flex: 1;
+    padding: 0 14px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #ffffff;
+    text-align: left;
+}
+
+
+.knopka-gold {
+    background: linear-gradient(90deg, rgba(245, 175, 25, 0.35) 0%, rgba(241, 39, 17, 0.15) 100%);
+    border-color: rgba(255, 200, 87, 0.55);
+}
+
+.knopka-gold .arrow-box {
+    border-right-color: rgba(255, 200, 87, 0.35);
+}
+
+.knopka-gold:hover {
+    background: linear-gradient(90deg, rgba(245, 175, 25, 0.6) 0%, rgba(241, 39, 17, 0.3) 100%);
+    border-color: #ffd166;
+}
+
+
+.right-side {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fishes-img {
+    width: 100%;
+    max-width: 540px;
+    height: auto;
+    display: block;
+}
+
+
+
+
+@media (max-width: 850px) {
+    .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 32px;
+    }
+
+    .left-side {
+        width: 100%;
+        max-width: 560px;
+    }
+
+    .right-side {
+        width: 100%;
+    }
+
+    .fishes-img {
+        max-width: 420px;
+    }
+}
+
+
+@media (max-width: 550px) {
+    .ocean-section {
+        padding: 32px 16px;
+    }
+
+    h1 {
+        font-size: 34px;
+        margin-bottom: 14px;
+    }
+
+    .desc {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .buttons-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .fishes-img {
+        max-width: 340px;
+    }
+}
+
+
+@media (max-width: 400px) {
+    .ocean-section {
+        padding: 24px 12px;
+    }
+
+    .container {
+        gap: 24px;
+    }
+
+    h1 {
+        font-size: 26px;
+        letter-spacing: 0.5px;
+    }
+
+    .desc {
+        font-size: 12px;
+        line-height: 1.55;
+        margin-bottom: 16px;
+    }
+
+    .contract-block {
+        margin-bottom: 22px;
+    }
+
+    .contract-label {
+        font-size: 10px;
+    }
+
+    .contract-code {
+        font-size: 11px;
+    }
+
+    .buttons-grid {
+        gap: 10px;
+    }
+
+    .knopka {
+        height: 40px;
+    }
+
+    .arrow-box {
+        width: 38px;
+        font-size: 14px;
+    }
+
+    .btn-text {
+        padding: 0 12px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .fishes-img {
+        max-width: 280px;
+    }
+}
